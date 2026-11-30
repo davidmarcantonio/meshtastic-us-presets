@@ -3,3 +3,6 @@ contact_links:
   - name: Meshtastic Local Groups (official list)
     url: https://meshtastic.org/docs/community/local-groups/
     about: Find a community near you. This repository only records what those communities publish.
+  - name: Submit settings without GitHub
+    url: https://docs.google.com/forms/d/e/1FAIpQLScHctnZZK1ZJS9I6Ng3Km08NRMSlCCHYbkVx2Wmj9F26QTkeA/viewform
+    about: A Google Form for the same thing. Sign in with any Google account; no GitHub needed.

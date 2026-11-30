@@ -4,7 +4,11 @@
 
 Record what the community says, and link where it says it. Never guess a value. If the community doesn't state something, leave the field out.
 
-## Easiest: the issue form
+## Easiest: the submission form
+
+Fill in the [settings submission form](https://docs.google.com/forms/d/e/1FAIpQLScHctnZZK1ZJS9I6Ng3Km08NRMSlCCHYbkVx2Wmj9F26QTkeA/viewform). It needs a Google sign-in (to keep spam out) but no GitHub account. Give the link where the community publishes its settings, and a maintainer checks it and adds the file.
+
+## With a GitHub account: the issue form
 
 Open ["Submit or update a community"](../../issues/new?template=community.yml) and fill in the fields. This works well when the settings are in a Discord pin or a Facebook post: copy them into the form and say where you read them. A maintainer turns it into a file.
 
