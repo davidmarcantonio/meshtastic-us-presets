@@ -6,6 +6,8 @@ Local meshes often run something other than the firmware defaults: a different m
 
 Unofficial. Not affiliated with Meshtastic LLC or with any community listed. Maintained by [David Marcantonio](https://marcantonio.me).
 
+**Know a community that's missing or out of date? [Submit its settings](https://docs.google.com/forms/d/e/1FAIpQLScHctnZZK1ZJS9I6Ng3Km08NRMSlCCHYbkVx2Wmj9F26QTkeA/viewform).** A Google sign-in is all it takes; no GitHub account needed.
+
 ## What's in it
 
 ```
