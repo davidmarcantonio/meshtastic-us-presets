@@ -3,20 +3,50 @@
   "state": "TX",
   "name": "Austin Mesh",
   "area": "Austin area",
-  "status": "listed",
+  "status": "published",
   "sources": [
-    "https://meshtastic.org/docs/community/local-groups/",
-    "https://discord.gg/6a5Sv2s9bG",
-    "https://austinmesh.org/",
-    "https://austinmesh.pages.dev/join"
+    "https://www.austinmesh.org/join/meshtastic-setup/",
+    "https://austinmesh.pages.dev/join",
+    "https://discord.gg/6a5Sv2s9bG"
   ],
-  "checked": "2026-11-19",
+  "checked": "2026-12-02",
   "contact": {
     "type": "discord",
     "url": "https://discord.gg/6a5Sv2s9bG"
   },
   "notes": [
-    "Their join page gives no modem preset or frequency slot; ask in Discord.",
-    "It does publish: role CLIENT (CLIENT_MUTE for a node that isn't helping the network), start with 3 hops, node info, position and telemetry every hour, MQTT off and Ignore MQTT on."
-  ]
+    "Their setup page says not to change the frequency slot or frequency override; leave the slot on automatic.",
+    "Start with 3 hops; their join page allows 4 or 5 in some cases.",
+    "CLIENT_MUTE is for a node that isn't helping the network."
+  ],
+  "lora": {
+    "region": "US",
+    "regionNum": 1,
+    "modemPreset": "LONG_FAST",
+    "modemPresetNum": 0,
+    "frequencySlot": null
+  },
+  "primaryChannel": {
+    "name": "",
+    "psk": "AQ=="
+  },
+  "uses": {
+    "default": {
+      "role": "CLIENT",
+      "roleNum": 0,
+      "hopLimit": 3,
+      "nodeInfoSecs": 3600,
+      "positionSecs": 3600,
+      "smartPosition": true,
+      "telemetrySecs": 3600
+    },
+    "extra": {
+      "role": "CLIENT_MUTE",
+      "roleNum": 1
+    }
+  },
+  "mqtt": {
+    "okToMqtt": true,
+    "advice": "Their setup page says turn on both Ignore MQTT and OK to MQTT. Their join page says MQTT off and Ignore MQTT on."
+  }
 }

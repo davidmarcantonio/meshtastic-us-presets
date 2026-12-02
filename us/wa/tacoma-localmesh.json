@@ -1,0 +1,19 @@
+{
+  "id": "us/wa/tacoma-localmesh",
+  "state": "WA",
+  "name": "Tacoma.localmesh",
+  "area": "Tacoma",
+  "status": "listed",
+  "sources": [
+    "https://github.com/ShakataGaNai/awesome-meshtastic",
+    "https://tacoma.localmesh.org/doku.php?id=start"
+  ],
+  "checked": "2026-12-02",
+  "contact": {
+    "type": "website",
+    "url": "https://tacoma.localmesh.org/doku.php?id=start"
+  },
+  "notes": [
+    "Their wiki start page states no radio settings; contact is by email from the wiki."
+  ]
+}

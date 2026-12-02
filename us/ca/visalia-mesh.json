@@ -7,7 +7,7 @@
   "sources": [
     "https://visaliamesh.com/wiki"
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-02",
   "contact": {
     "type": "website",
     "url": "https://visaliamesh.com/"
@@ -59,6 +59,7 @@
   "notes": [
     "The wiki publishes a 'Visalia' secondary channel.",
     "CLIENT_MUTE is recommended for pocket and mobile radios.",
-    "Their wiki warns that firmware 2.8+ defaults new US setups to LongTurbo."
+    "Their wiki warns that firmware 2.8+ defaults new US setups to LongTurbo.",
+    "Their wiki says Visalia has a small MediumFast presence but has not migrated, and that the local mesh is now mostly MeshCore. Watch their Discord before changing preset."
   ]
 }

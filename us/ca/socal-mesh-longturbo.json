@@ -1,13 +1,14 @@
 {
   "id": "us/ca/socal-mesh-longturbo",
   "state": "CA",
-  "name": "SoCal Mesh (LongTurbo, homepage default)",
+  "name": "SoCal Mesh",
   "area": "Orange County, Laguna, greater Southern California",
   "status": "published",
   "sources": [
-    "https://socalmesh.org/"
+    "https://socalmesh.org/",
+    "https://socalmesh.org/help/best-practices/"
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-02",
   "contact": {
     "type": "website",
     "url": "https://socalmesh.org/"
@@ -59,7 +60,9 @@
     "advice": "Recommended, so your node shows up on the community maps."
   },
   "notes": [
-    "The homepage lists LongTurbo slot 14 (908.750 MHz); the best-practices page still lists LongFast slot 20. If you hear nobody, try the LongFast entry.",
-    "Do not use the REPEATER role."
+    "Both their homepage and best-practices page (updated 2026-11-25) give LongTurbo on slot 14. Leaving the slot on 0 also lands on 14.",
+    "They ask members not to use LongFast or MediumFast, citing FCC rule 15.247. Radios on different presets cannot hear each other.",
+    "They recommend firmware 2.7.26 Beta; LongTurbo needs 2.7.17 or newer.",
+    "Hop limit 3 to 5 is fine locally. ROUTER only for a planned mountain-top site; do not use REPEATER."
   ]
 }

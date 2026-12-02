@@ -3,15 +3,36 @@
   "state": "CO",
   "name": "Northern Colorado Mesh Group",
   "area": "Northern Colorado",
-  "status": "listed",
+  "status": "published",
   "sources": [
-    "https://meshtastic.org/docs/community/local-groups/",
+    "https://nocomesh.org/docs/getting-started/configuration/radio/lora/",
     "https://nocomesh.org",
-    "https://discord.gg/eSa42W5Bzp"
+    "https://meshtastic.org/docs/community/local-groups/"
   ],
-  "checked": "2026-11-19",
+  "checked": "2026-12-02",
   "contact": {
     "type": "discord",
     "url": "https://discord.gg/eSa42W5Bzp"
-  }
+  },
+  "lora": {
+    "region": "US",
+    "regionNum": 1,
+    "modemPreset": "LONG_FAST",
+    "modemPresetNum": 0,
+    "frequencySlot": 20,
+    "frequencyMHz": 906.875
+  },
+  "uses": {
+    "default": {
+      "hopLimit": 3
+    }
+  },
+  "mqtt": {
+    "okToMqtt": true,
+    "advice": "OK to MQTT on, Ignore MQTT off."
+  },
+  "notes": [
+    "Their LoRa page lists LONG_FAST or MEDIUM_SLOW and says they are slowly moving to MEDIUM_SLOW. No slot is given for MEDIUM_SLOW; ask in their Discord.",
+    "Raise hops only for testing, then set it back to 3."
+  ]
 }

@@ -1,13 +1,13 @@
 {
   "id": "us/fl/florida-mesh-mediumfast",
   "state": "FL",
-  "name": "Florida Mesh (MediumFast, southeast coast and Jacksonville)",
-  "area": "Southeast coast from Sebastian to Layton Key (Monroe through Okeechobee counties); Jacksonville and Duval County",
+  "name": "Florida Mesh (MediumFast, southeast coast)",
+  "area": "Southeast coast from Sebastian to Layton Key (Monroe through Okeechobee counties)",
   "status": "published",
   "sources": [
     "https://areyoumeshingwith.us/docs/meshtastic/regional-lora-settings/"
   ],
-  "checked": "2026-11-19",
+  "checked": "2026-12-02",
   "contact": {
     "type": "website",
     "url": "https://areyoumeshingwith.us/"
@@ -24,7 +24,7 @@
   },
   "notes": [
     "Their page says to leave the frequency slot on 0 (automatic), which is slot 45 with the default channel name. Set 45 by hand only if you rename the primary channel.",
-    "Jacksonville and Duval County moved to MediumFast on 2026-03-28; the southeast coast moved in 2026.",
+    "The southeast coast moved to MediumFast in 2026; the page gives the date two different ways.",
     "Brevard County is listed as a dual LongFast and MediumFast area."
   ]
 }

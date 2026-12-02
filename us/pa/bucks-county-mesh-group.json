@@ -3,18 +3,25 @@
   "state": "PA",
   "name": "Bucks County Mesh Group",
   "area": "Bucks County",
-  "status": "listed",
+  "status": "published",
   "sources": [
-    "https://meshtastic.org/docs/community/local-groups/",
-    "https://bucksmesh.net",
-    "https://discord.gg/S6P3mwWgBx"
+    "https://bucksmesh.net/meshtastic/",
+    "https://bucksmesh.net"
   ],
-  "checked": "2026-11-19",
+  "checked": "2026-12-02",
   "contact": {
     "type": "discord",
     "url": "https://discord.gg/S6P3mwWgBx"
   },
   "notes": [
-    "Their site recommends MeshCore over Meshtastic."
-  ]
+    "Their Meshtastic page names LongTurbo as the current recommended preset and gives no other values. Leave the slot on automatic.",
+    "Their site also runs MeshCore and recommends it."
+  ],
+  "lora": {
+    "region": "US",
+    "regionNum": 1,
+    "modemPreset": "LONG_TURBO",
+    "modemPresetNum": 9,
+    "frequencySlot": null
+  }
 }

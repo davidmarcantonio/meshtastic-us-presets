@@ -1,0 +1,19 @@
+{
+  "id": "us/la/louisiana-mesh-community",
+  "state": "LA",
+  "name": "Louisiana Mesh Community",
+  "area": "Louisiana",
+  "status": "listed",
+  "sources": [
+    "https://github.com/ShakataGaNai/awesome-meshtastic",
+    "https://louisianamesh.org/"
+  ],
+  "checked": "2026-12-02",
+  "contact": {
+    "type": "website",
+    "url": "https://louisianamesh.org/"
+  },
+  "notes": [
+    "Their website could not be read on 2026-12-02, so it has not been checked for published settings."
+  ]
+}

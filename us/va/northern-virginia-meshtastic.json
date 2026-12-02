@@ -1,0 +1,16 @@
+{
+  "id": "us/va/northern-virginia-meshtastic",
+  "state": "VA",
+  "name": "Northern Virginia Meshtastic",
+  "area": "Northern Virginia",
+  "status": "listed",
+  "sources": [
+    "https://github.com/ShakataGaNai/awesome-meshtastic",
+    "https://groups.io/g/NoVa-Meshtastic"
+  ],
+  "checked": "2026-12-02",
+  "contact": {
+    "type": "groupsio",
+    "url": "https://groups.io/g/NoVa-Meshtastic"
+  }
+}
