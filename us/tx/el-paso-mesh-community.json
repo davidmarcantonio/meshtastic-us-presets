@@ -7,7 +7,9 @@
   "sources": [
     "https://meshtastic.org/docs/community/local-groups/",
     "https://elpmesh.org",
-    "https://discord.gg/jC7CxhbAD2"
+    "https://discord.gg/jC7CxhbAD2",
+    "https://github.com/ShakataGaNai/awesome-meshtastic",
+    "https://discord.gg/elp-mesh"
   ],
   "checked": "2026-11-19",
   "contact": {
@@ -15,6 +17,7 @@
     "url": "https://discord.gg/jC7CxhbAD2"
   },
   "notes": [
-    "Their site covers MeshCore only; it states no Meshtastic settings."
+    "Their site covers MeshCore only; it states no Meshtastic settings.",
+    "awesome-meshtastic also lists an El Paso Meshtastic Community Discord at discord.gg/elp-mesh. Their website could not be read on 2026-12-02."
   ]
 }
