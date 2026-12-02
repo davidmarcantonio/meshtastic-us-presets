@@ -1,0 +1,52 @@
+{
+  "id": "us/nc/nc-mesh",
+  "state": "NC",
+  "name": "NC Mesh",
+  "area": "North Carolina, statewide",
+  "status": "published",
+  "sources": [
+    "https://ncmesh.net/start/",
+    "https://ncmesh.net/"
+  ],
+  "checked": "2026-12-02",
+  "contact": {
+    "type": "discord",
+    "url": "https://discord.gg/AUjz5RGGVu"
+  },
+  "lora": {
+    "region": "US",
+    "regionNum": 1,
+    "modemPreset": "LONG_FAST",
+    "modemPresetNum": 0,
+    "frequencySlot": 20,
+    "frequencyMHz": 906.875
+  },
+  "primaryChannel": {
+    "name": "",
+    "psk": "AQ=="
+  },
+  "uses": {
+    "default": {
+      "hopLimit": 5,
+      "nodeInfoSecs": 3600,
+      "positionSecs": 3600,
+      "smartPosition": true
+    },
+    "everyday": {
+      "role": "CLIENT",
+      "roleNum": 0
+    }
+  },
+  "mqtt": {
+    "okToMqtt": true,
+    "advice": "OK to MQTT on and Ignore MQTT off. They run their own server; the setup page has the details.",
+    "server": "mqtt.ncmesh.net",
+    "rootTopic": "msh/US"
+  },
+  "notes": [
+    "Their page says slot 20 on Android and 0 on iPhone; both land on 906.875 MHz.",
+    "Roles: CLIENT or CLIENT_MUTE in a pocket, CLIENT_MUTE indoors at home, CLIENT or CLIENT_BASE for a well-placed node, ROUTER only on a tower or mountain top.",
+    "They add a secondary channel named NCMesh with the default key AQ==.",
+    "Licensed operator (ham) mode stays off."
+  ]
+}

@@ -8,9 +8,12 @@
     "https://mrymesh.net/",
     "https://discord.gg/xeqYpc5D89"
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-02",
   "contact": {
     "type": "discord",
     "url": "https://discord.gg/xeqYpc5D89"
-  }
+  },
+  "notes": [
+    "mrymesh.net redirects straight to their Discord."
+  ]
 }

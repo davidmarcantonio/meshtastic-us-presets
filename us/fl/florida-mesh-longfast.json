@@ -7,7 +7,7 @@
   "sources": [
     "https://areyoumeshingwith.us/docs/meshtastic/regional-lora-settings/"
   ],
-  "checked": "2026-11-19",
+  "checked": "2026-12-02",
   "contact": {
     "type": "website",
     "url": "https://areyoumeshingwith.us/"
@@ -24,7 +24,7 @@
   },
   "notes": [
     "Their page says to leave the frequency slot on 0 (automatic), which is slot 20 with the default channel name. Set 20 by hand only if you rename the primary channel.",
-    "Jacksonville and Duval County, and the southeast coast from Sebastian to Layton Key, use MediumFast instead; see the other Florida Mesh entry.",
+    "The southeast coast from Sebastian to Layton Key uses MediumFast instead; see the other Florida Mesh entry.",
     "Brevard County is listed as a dual LongFast and MediumFast area."
   ]
 }

@@ -9,7 +9,7 @@
     "https://nyme.sh/",
     "https://nyme.sh"
   ],
-  "checked": "2026-11-19",
+  "checked": "2026-12-02",
   "contact": {
     "type": "discord",
     "url": "https://discord.nyme.sh"
@@ -46,9 +46,9 @@
     "advice": "Optional: turn on OK to MQTT to show your node on their map and chat."
   },
   "notes": [
-    "nyme.sh runs more than one network. Their homepage says the main network is moving to a non-default frequency slot; check their Discord for which one is active near you.",
+    "nyme.sh runs three Meshtastic networks: MediumSlow slot 48 (described as the most established and active), LongTurbo slot 14, and legacy LongFast slot 20 (not recommended for new nodes). Their homepage says the main network is on a non-default slot.",
     "Intervals are minimums ('or longer'). Telemetry off for personal nodes.",
     "Infrastructure nodes: CLIENT_BASE, 2 hops, unmessagable.",
-    "LongTurbo became the firmware default in Meshtastic 2.8. A legacy LongFast network on slot 20 also still exists."
+    "LongTurbo became the firmware default in Meshtastic 2.8."
   ]
 }

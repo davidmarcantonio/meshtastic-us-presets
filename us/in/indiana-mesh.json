@@ -1,0 +1,16 @@
+{
+  "id": "us/in/indiana-mesh",
+  "state": "IN",
+  "name": "Indiana Mesh",
+  "area": "Indiana, statewide",
+  "status": "listed",
+  "sources": [
+    "https://github.com/ShakataGaNai/awesome-meshtastic",
+    "https://discord.gg/j2fGcuMUAu"
+  ],
+  "checked": "2026-12-02",
+  "contact": {
+    "type": "discord",
+    "url": "https://discord.gg/j2fGcuMUAu"
+  }
+}

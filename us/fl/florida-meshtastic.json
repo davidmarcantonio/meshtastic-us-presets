@@ -1,0 +1,19 @@
+{
+  "id": "us/fl/florida-meshtastic",
+  "state": "FL",
+  "name": "Florida Meshtastic",
+  "area": "Florida",
+  "status": "listed",
+  "sources": [
+    "https://github.com/ShakataGaNai/awesome-meshtastic",
+    "https://discord.gg/WRcfFH4sGz"
+  ],
+  "checked": "2026-12-02",
+  "contact": {
+    "type": "discord",
+    "url": "https://discord.gg/WRcfFH4sGz"
+  },
+  "notes": [
+    "Separate from Florida Mesh (areyoumeshingwith.us); see those entries for published Florida settings."
+  ]
+}
