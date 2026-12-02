@@ -2,7 +2,7 @@
 #
 # Pull requests: validate, and rebuild index.json to prove it builds. The result is not committed to the
 # pull request, because a generated file edited in every open pull request would make them conflict.
-# main: rebuild index.json and commit it if it changed.
+# main: rebuild index.json on the newest main and commit it if it changed.
 #
 # Actions are pinned to commit SHAs.
 name: Validate and index
@@ -26,8 +26,8 @@ jobs:
     permissions:
       contents: write   # main only: commit the rebuilt index.json. Pull requests never push.
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 22
           cache: npm
@@ -42,9 +42,24 @@ jobs:
           node -e 'const i=require("./index.json");console.log(`index.json: ${i.count} communities in ${Object.keys(i.states).length} states`)' >> "$GITHUB_STEP_SUMMARY"
       - name: Commit rebuilt index.json (main only)
         if: steps.index.outputs.changed == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        # Rebuild on the newest main, not the commit that triggered this run. A manual run or another push
+        # can move main first, and pushing a commit built on an older main is rejected ("fetch first").
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.json
-          git commit -m "Rebuild index.json"
-          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            git fetch --depth=1 origin main
+            git reset --hard FETCH_HEAD
+            npm run validate
+            npm run index
+            if git diff --quiet -- index.json; then
+              echo "index.json is already current on main."
+              exit 0
+            fi
+            git add index.json
+            git commit -m "Rebuild index.json"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "main moved during the push, trying again ($attempt)."
+            sleep 5
+          done
+          exit 1
