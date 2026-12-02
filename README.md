@@ -72,6 +72,7 @@ The data is public domain (CC0). No permission or credit needed.
 ## Keeping it current
 
 - A monthly check re-reads every source, updates `checked`, and opens a pull request for anything that changed.
+- **[What's new](CHANGELOG.md)** lists every community added or changed, newest first.
 - **Easiest: the [settings submission form](https://docs.google.com/forms/d/e/1FAIpQLScHctnZZK1ZJS9I6Ng3Km08NRMSlCCHYbkVx2Wmj9F26QTkeA/viewform).** Sign in with any Google account, fill in what your community publishes, and link where it says so. No GitHub account, JSON or email needed.
 - Have a GitHub account? The ["Submit or update a community"](../../issues/new?template=community.yml) issue form works too.
 - See [CONTRIBUTING.md](CONTRIBUTING.md) to edit files directly.

@@ -51,3 +51,13 @@ Settings relayed from a private channel can be accepted as `published` only if a
 ## Removing a community
 
 If a group has shut down or asks to be removed, open an issue or a pull request deleting its file.
+
+## Changelog
+
+[CHANGELOG.md](CHANGELOG.md) is the plain-language list of what changed, for people who use the data rather than edit it. [MeshNewb](https://meshnewb.com) links to it. Any pull request that adds, removes, or changes the settings of a community adds an entry:
+
+- Add a new `## YYYY-MM-DD: <what happened>` section directly below the marker comment, newest first (or add to today's section if there is one).
+- First line: the totals after the change (`N communities, M with settings`) and a `[Details](…/pull/N)` link to the pull request.
+- Then whichever of these groups apply, one line per community, `State: Name`, with the state written out: **New**, **Now with settings**, **Changed**, **Removed**.
+- Short, plain sentences, no field names or JSON. Name the preset in words (LongFast, slot 20), not the enum.
+- A re-check that only moves `checked` dates needs no entry.
